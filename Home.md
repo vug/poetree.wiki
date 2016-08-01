@@ -1,6 +1,10 @@
 # Resources
 
 * [Poetree (Local)](file:///C:/Users/veliu/Documents/GitRepos/poetree/index.html)
+* Diff
+  * [John Resig - Javascript Diff Algorithm](http://ejohn.org/projects/javascript-diff-algorithm/)
+  * [liddiard/text\-diff: Visual JavaScript text diff library\. Node\.js module created from https://code\.google\.com/p/google\-diff\-match\-patch/\.](https://github.com/liddiard/text-diff) (semantic cleanup)
+  * [kpdecker/jsdiff: A javascript text differencing implementation\.](https://github.com/kpdecker/jsdiff)
 * [Classes \- JavaScript \| MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 * Tree diagram visualization tools
   * [Treant\.js \- javascript library for drawing tree diagrams](http://fperucic.github.io/treant-js/). Needs a JSON where parental relationship has to be declared explicitly.
