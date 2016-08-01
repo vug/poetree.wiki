@@ -1,5 +1,5 @@
 # ToDo:
-* Design: 
+* Design: don't traverse the tree always. Lookup using a table.
   * complete_works = {author: ..., editedAt: ..., poems: [poem1, poem2, ...]}
   * poemN = {id: ..., title: ..., content: ..., createdAt: ..., editedAt: ..., children: [child1, child2, ...]}
   * id2Nodes = Array[selectedPoemIdx][instanceIdx]
