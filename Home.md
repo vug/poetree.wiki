@@ -1,3 +1,10 @@
+# ToDo:
+* UI: select to select poem in works
+* UI: button to create clone child
+* UI: disable editing of a node with child. (OR, allow editing of childless nodes)
+* Calculate diff of node and its parent
+* UI: show diff
+
 # Resources
 
 * [Poetree (Local)](file:///C:/Users/veliu/Documents/GitRepos/poetree/index.html)
