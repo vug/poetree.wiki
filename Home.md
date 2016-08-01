@@ -7,6 +7,11 @@
     * clone instance first create the node, newNode. 
     * Then id2Nodes[selectedPoemIdx].push(newNode)
     * Then newNode.id = id2Nodes[selectedPoemIdx].length - 1
+  * Maybe, this will deleting harder. instead of an Array[selectedPoemIdx][instanceIdx], have a
+    * instanceIdx = Array[selectedPoemIdx].highestKey() + 1;
+    * Array[selectedPoemIdx] = {instanceIdx: newNode};
+    * newNode.id = instanceIdx;
+    
 * UI: Start new Poem button
 * Calculate diff of node and its parent
 * UI: show diff
