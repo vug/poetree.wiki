@@ -1,11 +1,12 @@
 # ToDo:
-* UI: button to create clone child
 * Calculate diff of node and its parent
 * UI: show diff
+* UI: button to delete node and its children
 
 ## Done
 * UI: select to select poem in works
 * UI: disable editing of a node with child. (OR, allow editing of childless nodes)
+* UI: button to create clone child
 
 # Resources
 
