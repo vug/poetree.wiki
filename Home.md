@@ -1,4 +1,13 @@
 # ToDo:
+* Design: 
+  * complete_works = {author: ..., editedAt: ..., poems: [poem1, poem2, ...]}
+  * poemN = {id: ..., title: ..., content: ..., createdAt: ..., editedAt: ..., children: [child1, child2, ...]}
+  * id2Nodes = Array[selectedPoemIdx][instanceIdx]
+  * for each created 
+    * clone instance first create the node, newNode. 
+    * Then id2Nodes[selectedPoemIdx].push(newNode)
+    * Then newNode.id = id2Nodes[selectedPoemIdx].length - 1
+* UI: Start new Poem button
 * Calculate diff of node and its parent
 * UI: show diff
 * UI: button to delete node and its children
