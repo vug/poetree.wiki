@@ -11,13 +11,14 @@
     * instanceIdx = Array[selectedPoemIdx].highestKey() + 1;
     * Array[selectedPoemIdx] = {instanceIdx: newNode};
     * newNode.id = instanceIdx;
-    
-* UI: Start new Poem button
-* Calculate diff of node and its parent
-* UI: show diff
-* UI: button to delete node and its children
+* Maybe use this diff tool via CDN https://cdnjs.com/libraries/jsdiff
+
 
 ## Done
+* UI: Start new Poem button
+* UI: show diff
+* Calculate diff of node and its parent
+* UI: button to delete node and its children
 * UI: select to select poem in works
 * UI: disable editing of a node with child. (OR, allow editing of childless nodes)
 * UI: button to create clone child
